@@ -3,6 +3,7 @@
     <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="317" y2="0"><stop offset="0" stop-color="#E7C873" stop-opacity="0"/><stop offset="1" stop-color="#E7C873" stop-opacity="0.9"/></linearGradient>
     <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="583" y1="0" x2="840" y2="0"><stop offset="0" stop-color="#E7C873" stop-opacity="0.9"/><stop offset="1" stop-color="#E7C873" stop-opacity="0"/></linearGradient>
   </defs>
+  <rect x="1" y="1" width="898" height="82" rx="14" fill="#0E0B19" stroke="#E7C873" stroke-opacity="0.18"/>
   <line x1="60" y1="34" x2="317" y2="34" stroke="url(#l)" stroke-width="1.5"/>
   <line x1="583" y1="34" x2="840" y2="34" stroke="url(#r)" stroke-width="1.5"/>
   <rect x="313" y="30" width="8" height="8" fill="#E7C873" transform="rotate(45 317 34)"/>
