@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 62" width="230" height="62" role="img" aria-label="View my resume">
+<rect x="7" y="9" width="220" height="50" rx="10" fill="#4ADE80"/>
+<rect x="2" y="3" width="220" height="50" rx="10" fill="#15112B" stroke="#E4E4E7" stroke-width="2"/>
+<path d="M20 15 h12 l6 6 v18 a2 2 0 0 1 -2 2 h-16 a2 2 0 0 1 -2 -2 v-22 a2 2 0 0 1 2 -2z" fill="none" stroke="#FAFAFA" stroke-width="2" stroke-linejoin="round"/><path d="M32 15 v6 h6" fill="none" stroke="#FAFAFA" stroke-width="2" stroke-linejoin="round"/><path d="M22.5 27 h11 M22.5 31.5 h11 M22.5 36 h7" stroke="#FAFAFA" stroke-width="1.8" stroke-linecap="round"/>
+<text x="52" y="34" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FAFAFA" text-anchor="start" >Resume</text>
+<text x="204" y="34" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#4ADE80" text-anchor="end" >↗</text>
+</svg>

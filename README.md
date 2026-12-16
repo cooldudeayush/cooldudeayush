@@ -42,7 +42,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ayush-ranjan-24142522b/"><img src="assets/cards/btn-linkedin.svg" width="23%" alt="LinkedIn" /></a>&nbsp;
   <a href="https://www.instagram.com/ayushranjan73/"><img src="assets/cards/btn-instagram.svg" width="23%" alt="Instagram" /></a>&nbsp;
-  <a href="mailto:ayush.13ashu@gmail.com"><img src="assets/cards/btn-email.svg" width="23%" alt="Email: ayush.13ashu@gmail.com" /></a>
+  <a href="mailto:ayush.13ashu@gmail.com"><img src="assets/cards/btn-email.svg" width="23%" alt="Email: ayush.13ashu@gmail.com" /></a>&nbsp;
+  <a href="assets/Ayush_Ranjan_Resume.pdf"><img src="assets/cards/btn-resume.svg" width="23%" alt="View my resume (PDF)" /></a>
 </p>
 
 <img src="assets/cards/footer-wave.svg" width="100%" alt="" />
