@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 62" width="260" height="62" role="img" aria-label="Try the live demo">
+<rect x="7" y="9" width="250" height="50" rx="10" fill="#22D3EE"/>
+<rect x="2" y="3" width="250" height="50" rx="10" fill="#15112B" stroke="#E4E4E7" stroke-width="2"/>
+<circle cx="31" cy="28" r="13" fill="#22D3EE"><animate attributeName="r" values="12;14;12" dur="1.8s" repeatCount="indefinite"/></circle>
+<path d="M27 21.5 L37 28 L27 34.5 Z" fill="#0B0914"/>
+<text x="56" y="34" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FAFAFA" text-anchor="start" >Try the live demo</text>
+<text x="234" y="34" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#22D3EE" text-anchor="end" >↗</text>
+</svg>

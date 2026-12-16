@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-label="Let's build something useful.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15112B"/><stop offset="1" stop-color="#09090F"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A78BFA"><animate attributeName="stop-color" values="#A78BFA;#EC4899;#22D3EE;#A78BFA" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#22D3EE"><animate attributeName="stop-color" values="#22D3EE;#A78BFA;#EC4899;#22D3EE" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip"><rect x="2" y="2" width="896" height="172" rx="20"/></clipPath>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <linearGradient id="ft" gradientUnits="userSpaceOnUse" x1="591" y1="0" x2="733" y2="0">
+      <stop offset="0" stop-color="#EC4899"><animate attributeName="stop-color" values="#EC4899;#A78BFA;#22D3EE;#EC4899" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#A78BFA"><animate attributeName="stop-color" values="#A78BFA;#22D3EE;#EC4899;#A78BFA" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="650" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient></defs>
+  <rect x="1.5" y="1.5" width="897" height="173" rx="20" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
+  <g clip-path="url(#clip)"><rect y="0" width="270" height="176" fill="url(#sweep)" transform="skewX(-20)">
+    <animate attributeName="x" values="-540;1170;1170" keyTimes="0;0.45;1" dur="7s" repeatCount="indefinite"/></rect></g>
+  <text x="167" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="400" fill="#FAFAFA" text-anchor="start" font-style="italic" textLength="410" lengthAdjust="spacingAndGlyphs">Let's build something</text>
+  <text x="591" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="url(#ft)" text-anchor="start" font-style="italic" textLength="142" lengthAdjust="spacingAndGlyphs">useful.</text>
+  <line x1="250" y1="110" x2="650" y2="110" stroke="url(#rule)" stroke-width="1"/>
+  <path transform="translate(315.0,128.0) scale(0.8333)" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/>
+  <text x="347" y="144" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="18" font-weight="700" fill="#F4F4F5" text-anchor="start" textLength="238" lengthAdjust="spacingAndGlyphs">ayush.13ashu@gmail.com</text>
+</svg>

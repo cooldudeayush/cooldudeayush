@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="RecruitAI: An AI interviewer that reads your resume, asks follow-ups and scores every answer. View on GitHub.">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15112B"/><stop offset="1" stop-color="#09090F"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EC4899"><animate attributeName="stop-color" values="#EC4899;#A78BFA;#A78BFA;#EC4899" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#A78BFA"><animate attributeName="stop-color" values="#A78BFA;#EC4899;#A78BFA;#A78BFA" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip"><rect x="2" y="2" width="896" height="296" rx="20"/></clipPath>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EC4899"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <radialGradient id="panel" cx="0.5" cy="0.5" r="0.7"><stop offset="0" stop-color="#EC4899" stop-opacity="0.28"/><stop offset="1" stop-color="#EC4899" stop-opacity="0.06"/></radialGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="897" height="297" rx="20" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
+  <g clip-path="url(#clip)"><rect y="0" width="270" height="300" fill="url(#sweep)" transform="skewX(-20)">
+    <animate attributeName="x" values="-540;1170;1170" keyTimes="0;0.45;1" dur="7s" repeatCount="indefinite"/></rect></g>
+  <g clip-path="url(#clip)"><rect x="620" y="0" width="280" height="300" fill="url(#panel)"/></g>
+  <line x1="620" y1="2" x2="620" y2="298" stroke="#EC4899" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="642" y="40" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" fill="#EC4899" text-anchor="start" letter-spacing="1">No. 02</text>
+  <g transform="translate(684.8,80.8) scale(1.75)"><rect x="4" y="8" width="52" height="30" rx="10" fill="#EC4899" fill-opacity="0.85"/><path d="M14 38 l0 9 l9 -9z" fill="#EC4899" fill-opacity="0.85"/>
+      <rect x="14" y="18" width="30" height="3.5" rx="2" fill="#fff" fill-opacity="0.9"/><rect x="14" y="26" width="20" height="3.5" rx="2" fill="#fff" fill-opacity="0.7"/>
+      <rect x="36" y="44" width="46" height="28" rx="10" fill="#A78BFA" fill-opacity="0.9"/><path d="M72 72 l0 9 l-9 -9z" fill="#A78BFA" fill-opacity="0.9"/><circle cx="48" cy="58" r="3.2" fill="#fff"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="58" cy="58" r="3.2" fill="#fff"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="68" cy="58" r="3.2" fill="#fff"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle></g>
+  <text x="40" y="48" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="700" fill="#EC4899" text-anchor="start" letter-spacing="2">GEN AI · HACK &amp; FORGE 2026</text>
+  <rect x="482" y="29" width="106" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.55"/>
+  <circle cx="496" cy="42" r="4" fill="#FBBF24"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="506.2" y="47" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="12.5" font-weight="700" fill="#FBBF24" text-anchor="start" >LOCAL LLM</text>
+  <text x="40" y="104" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="900" fill="#FAFAFA" text-anchor="start" >RecruitAI</text>
+  <text x="40" y="142" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#D4D4D8" text-anchor="start" >An AI interviewer that reads your resume,</text>
+  <text x="40" y="168" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#D4D4D8" text-anchor="start" >asks follow-ups and scores every answer.</text>
+  <text x="40" y="222" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="900" fill="url(#txt)" text-anchor="start" >3</text><text x="40" y="243" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="11.5" font-weight="400" fill="#A1A1AA" text-anchor="start" letter-spacing="1.3">ROLE PORTALS</text><text x="205" y="222" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="900" fill="url(#txt)" text-anchor="start" >4</text><text x="205" y="243" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="11.5" font-weight="400" fill="#A1A1AA" text-anchor="start" letter-spacing="1.3">SCORE AXES</text><text x="370" y="222" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="900" fill="url(#txt)" text-anchor="start" >RAG</text><text x="370" y="243" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="11.5" font-weight="400" fill="#A1A1AA" text-anchor="start" letter-spacing="1.3">GROUNDED Qs</text>
+  <text x="40" y="279" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="13.5" font-weight="400" fill="#A1A1AA" text-anchor="start" >React  /  Vite  /  Ollama  /  RAG</text>
+  <rect x="425" y="256" width="168" height="34" rx="9" fill="#EC4899"/>
+  <rect x="420" y="251" width="168" height="34" rx="9" fill="#15112B" stroke="#E4E4E7" stroke-width="1.8"/>
+  <path transform="translate(433.0,259.0) scale(0.7500)" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#FAFAFA"/>
+  <text x="460" y="273" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="start" >View on GitHub ↗</text>
+</svg>

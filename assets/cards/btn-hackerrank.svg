@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 62" width="230" height="62" role="img" aria-label="HackerRank">
+<rect x="7" y="9" width="220" height="50" rx="10" fill="#4ADE80"/>
+<rect x="2" y="3" width="220" height="50" rx="10" fill="#15112B" stroke="#E4E4E7" stroke-width="2"/>
+<path transform="translate(18.0,16.0) scale(0.9167)" d="M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z" fill="#FAFAFA"/>
+<text x="52" y="34" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FAFAFA" text-anchor="start" >HackerRank</text>
+<text x="204" y="34" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#4ADE80" text-anchor="end" >↗</text>
+</svg>
