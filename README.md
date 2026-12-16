@@ -22,14 +22,14 @@
 <a href="https://github.com/cooldudeayush/Air-Draw"><img src="assets/cards/work-airdraw.svg" width="100%" alt="Air Draw: draw in mid-air with webcam hand tracking" /></a>
 <p align="right"><a href="https://air-draw-six.vercel.app/"><img src="assets/cards/try-airdraw.svg" width="30%" alt="Try Air Draw live" /></a></p>
 
-<a href="https://github.com/cooldudeayush/Recruit_ai"><img src="assets/cards/work-recruitai.svg" width="100%" alt="RecruitAI: AI interview simulator" /></a>
-<br/><br/>
-
 <a href="https://github.com/cooldudeayush/Bankruptcy-model-latest-"><img src="assets/cards/work-bankruptcy.svg" width="100%" alt="Bankruptcy Predictor: 1 to 5 year bankruptcy risk, 0.944 ROC-AUC" /></a>
 <p align="right"><a href="https://38oapp4x3f3psxrpqoyex6x.streamlit.app/"><img src="assets/cards/try-bankruptcy.svg" width="30%" alt="Try Bankruptcy Predictor live" /></a></p>
 
 <a href="https://github.com/cooldudeayush/Intelli-credit"><img src="assets/cards/work-intellicredit.svg" width="100%" alt="Intelli-Credit: AI corporate credit appraisal" /></a>
 <p align="right"><a href="https://intelli-credit-genx.streamlit.app/"><img src="assets/cards/try-intellicredit.svg" width="30%" alt="Try Intelli-Credit live" /></a></p>
+
+<a href="https://github.com/cooldudeayush/Recruit_ai"><img src="assets/cards/work-recruitai.svg" width="100%" alt="RecruitAI: AI interview simulator" /></a>
+<br/><br/>
 
 <img src="assets/cards/div-skills.svg" width="100%" alt="03 Toolbox" />
 

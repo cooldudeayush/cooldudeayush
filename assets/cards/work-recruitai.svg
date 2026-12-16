@@ -16,7 +16,7 @@
     <animate attributeName="x" values="-540;1170;1170" keyTimes="0;0.45;1" dur="7s" repeatCount="indefinite"/></rect></g>
   <g clip-path="url(#clip)"><rect x="620" y="0" width="280" height="300" fill="url(#panel)"/></g>
   <line x1="620" y1="2" x2="620" y2="298" stroke="#EC4899" stroke-opacity="0.45" stroke-width="1.5"/>
-  <text x="642" y="40" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" fill="#EC4899" text-anchor="start" letter-spacing="1">No. 02</text>
+  <text x="642" y="40" font-family="Consolas, 'Fira Code', 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" fill="#EC4899" text-anchor="start" letter-spacing="1">No. 04</text>
   <g transform="translate(684.8,80.8) scale(1.75)"><rect x="4" y="8" width="52" height="30" rx="10" fill="#EC4899" fill-opacity="0.85"/><path d="M14 38 l0 9 l9 -9z" fill="#EC4899" fill-opacity="0.85"/>
       <rect x="14" y="18" width="30" height="3.5" rx="2" fill="#fff" fill-opacity="0.9"/><rect x="14" y="26" width="20" height="3.5" rx="2" fill="#fff" fill-opacity="0.7"/>
       <rect x="36" y="44" width="46" height="28" rx="10" fill="#A78BFA" fill-opacity="0.9"/><path d="M72 72 l0 9 l-9 -9z" fill="#A78BFA" fill-opacity="0.9"/><circle cx="48" cy="58" r="3.2" fill="#fff"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="58" cy="58" r="3.2" fill="#fff"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="68" cy="58" r="3.2" fill="#fff"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle></g>
